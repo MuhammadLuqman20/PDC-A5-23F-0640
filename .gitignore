@@ -5,3 +5,16 @@ venv/
 .env
 .ipynb_checkpoints/
 *.o
+
+# Compiled executables
+/run_q3
+/src/question1/part_a
+/src/question1/part_b
+/src/question1/part_c
+/src/question2/part_a
+/src/question2/part_b
+/src/question2/part_c
+/src/question3/benchmark
+/src/question3/metrics
+/src/question3/part_a_parallel
+/src/question3/part_a_serial
